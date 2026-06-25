@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guía de Diligenciamiento PP7 · GESEG · Rebolo 2026</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,800;1,400;1,800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+:root{
+  --bg:#F4F4F4;--surface:#FFFFFF;--card:#FFFFFF;--card2:#F7F8FA;
+  --navy:#002855;--cobalt:#0057A8;--cobalt2:#00468A;
+  --gold:#C8A84B;--gold2:#9C7A2E;
+  --gold-bg:rgba(200,168,75,.13);--gold-brd:rgba(200,168,75,.38);
+  --stl-bg:rgba(0,87,168,.07);--stl-brd:rgba(0,87,168,.22);
+  --teal:#0E9F6E;--teal-bg:rgba(14,159,110,.09);--teal-brd:rgba(14,159,110,.25);
+  --orange:#E07A28;--orange-d:#B85C00;
+  --orange-bg:rgba(224,122,40,.09);--orange-brd:rgba(224,122,40,.30);
+  --accent:#D6534A;--acc2:#C0392B;
+  --acc-bg:rgba(214,83,74,.08);--acc-brd:rgba(214,83,74,.28);
+  --border:rgba(0,40,85,.11);--brd2:rgba(0,40,85,.06);
+  --ink:#1C2B3A;--ink2:#3D5568;--ink3:#5A6878;
+  --r:10px;--r2:16px;--r3:24px;
+  --sh:0 4px 24px rgba(0,40,85,.07);
+  --sh2:0 2px 12px rgba(0,40,85,.05);
+  --font-d:'Fraunces',Georgia,serif;
+  --font-b:'Space Grotesk',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--font-b);background:var(--bg);color:var(--ink);min-height:100vh;font-size:15px;line-height:1.7;}
+
+/* ── STRIPE ── */
+.stripe{height:3px;background:linear-gradient(90deg,var(--cobalt),var(--gold),var(--teal),var(--accent),var(--cobalt));background-size:400% 100%;animation:sA 6s linear infinite;}
+@keyframes sA{0%{background-position:0%}100%{background-position:400%}}
+
+/* ── TOPBAR ── */
+.topbar{background:rgba(255,255,255,.94);backdrop-filter:blur(18px);border-bottom:1px solid var(--border);padding:11px 36px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;position:sticky;top:3px;z-index:100;}
+.tb-brand{display:flex;align-items:center;gap:12px;}
+.tb-name{font-family:var(--font-d);font-size:.88em;font-weight:600;color:var(--ink);line-height:1.2;}
+.tb-name span{display:block;font-family:var(--font-b);font-weight:400;font-size:.80em;color:var(--ink3);}
+.tb-pills{display:flex;gap:7px;flex-wrap:wrap;}
+.pill{padding:4px 12px;border-radius:20px;font-size:.67em;font-weight:700;letter-spacing:.04em;border:1px solid;white-space:nowrap;}
+.pill-gold{background:var(--gold-bg);border-color:var(--gold-brd);color:var(--gold2);}
+.pill-stl{background:var(--stl-bg);border-color:var(--stl-brd);color:var(--cobalt);}
+.pill-red{background:var(--acc-bg);border-color:var(--acc-brd);color:var(--acc2);}
+.pill-teal{background:var(--teal-bg);border-color:var(--teal-brd);color:var(--teal);}
+
+/* ── HERO ── */
+.hero{background:linear-gradient(150deg,#002855 0%,#0057A8 100%);padding:52px 36px 72px;position:relative;overflow:hidden;}
+.hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:28px;background:var(--bg);border-radius:28px 28px 0 0;}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:52px 52px;}
+.hero-glow{position:absolute;top:-80px;right:-60px;width:480px;height:480px;border-radius:50%;background:radial-gradient(circle,rgba(200,168,75,.20) 0%,transparent 65%);pointer-events:none;}
+.hero-inner{max-width:920px;margin:0 auto;position:relative;z-index:1;}
+.doc-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(200,168,75,.16);border:1px solid rgba(200,168,75,.38);padding:5px 15px;border-radius:40px;margin-bottom:18px;font-size:.68em;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#FFE9B0;}
+.doc-badge::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--gold);animation:blink 1.6s infinite;}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.15}}
+.hero h1{font-family:var(--font-d);font-size:clamp(1.7em,3.5vw,2.8em);font-weight:800;color:#fff;line-height:1.1;margin-bottom:14px;font-style:italic;max-width:780px;}
+.hero h1 em{font-style:normal;color:#FFE9B0;}
+.hero-meta{display:flex;flex-wrap:wrap;gap:20px;margin-top:28px;}
+.hm-item{display:flex;flex-direction:column;gap:2px;}
+.hm-val{font-family:var(--font-d);font-size:1.7rem;font-weight:800;color:#fff;line-height:1;}
+.hm-val em{font-style:normal;color:#FFE9B0;font-size:.75em;}
+.hm-lbl{font-size:.67em;color:rgba(255,255,255,.58);text-transform:uppercase;letter-spacing:.08em;}
+.hm-sep{width:1px;background:rgba(255,255,255,.18);align-self:stretch;}
+
+/* ── WRAP ── */
+.wrap{max-width:920px;margin:0 auto;padding:40px 36px 80px;}
+@media(max-width:640px){.wrap{padding:24px 16px 60px;}}
+
+/* ── SECTION TITLE ── */
+.sec-title{font-family:var(--font-d);font-size:1.35em;font-weight:800;color:var(--navy);margin-bottom:6px;font-style:italic;}
+.sec-title em{font-style:normal;color:var(--cobalt);}
+.sec-sub{font-size:.84em;color:var(--ink3);margin-bottom:24px;line-height:1.6;}
+.sec-divider{display:flex;align-items:center;gap:14px;margin-bottom:28px;}
+.sd-dot{width:10px;height:10px;border-radius:50%;background:var(--gold);flex-shrink:0;}
+.sd-line{flex:1;height:1px;background:linear-gradient(90deg,var(--gold-brd),transparent);}
+
+/* ── CARDS ── */
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--r3);overflow:hidden;box-shadow:var(--sh);margin-bottom:20px;}
+.card-hdr{padding:18px 26px;border-bottom:1px solid var(--brd2);display:flex;align-items:center;gap:14px;background:var(--card);}
+.c-ico{width:42px;height:42px;border-radius:12px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:1.25em;}
+.ci-gold{background:var(--gold-bg);border:1px solid var(--gold-brd);}
+.ci-stl{background:var(--stl-bg);border:1px solid var(--stl-brd);}
+.ci-teal{background:var(--teal-bg);border:1px solid var(--teal-brd);}
+.ci-red{background:var(--acc-bg);border:1px solid var(--acc-brd);}
+.ci-org{background:var(--orange-bg);border:1px solid var(--orange-brd);}
+.c-eyebrow{font-size:.66em;font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:var(--ink3);margin-bottom:2px;}
+.c-ttl{font-family:var(--font-d);font-size:1em;font-weight:700;color:var(--ink);}
+.card-body{padding:24px 26px;}
+
+/* ── MANIF CARD (para ficha técnica) ── */
+.mc{border-radius:var(--r2);border:1px solid var(--border);margin-bottom:16px;background:var(--card);overflow:hidden;box-shadow:var(--sh2);}
+.mc-head{display:flex;align-items:flex-start;gap:14px;padding:18px 22px;background:var(--card2);border-bottom:1px solid var(--brd2);}
+.mc-num{width:36px;height:36px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-size:.95em;font-weight:800;color:var(--gold2);background:var(--gold-bg);border:1.5px solid var(--gold-brd);margin-top:1px;}
+.mc-label{font-size:.66em;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--cobalt);margin-bottom:4px;}
+.mc-title{font-family:var(--font-d);font-size:.97em;font-weight:700;color:var(--ink);line-height:1.45;}
+.mc-body{padding:18px 22px;}
+.mc-desc{font-size:.88em;color:var(--ink2);line-height:1.75;margin-bottom:14px;border-left:3px solid var(--gold-brd);padding-left:14px;}
+.mc-tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;}
+.tag{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:20px;font-size:.72em;font-weight:600;border:1px solid;}
+.tag-red{background:var(--acc-bg);border-color:var(--acc-brd);color:var(--acc2);}
+.tag-gold{background:var(--gold-bg);border-color:var(--gold-brd);color:var(--gold2);}
+.tag-stl{background:var(--stl-bg);border-color:var(--stl-brd);color:var(--cobalt);}
+.tag-teal{background:var(--teal-bg);border-color:var(--teal-brd);color:var(--teal);}
+.tag-org{background:var(--orange-bg);border-color:var(--orange-brd);color:var(--orange-d);}
+.mc-ind{background:var(--stl-bg);border:1px solid var(--stl-brd);border-radius:var(--r);padding:11px 14px;}
+.mc-ind-lbl{font-size:.67em;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--cobalt);margin-bottom:6px;}
+.mc-ind ul{padding-left:16px;font-size:.84em;color:var(--ink2);line-height:1.8;}
+
+/* ── INFO BOXES ── */
+.ib{border-radius:var(--r);padding:13px 17px;display:flex;gap:11px;align-items:flex-start;margin-bottom:16px;font-size:.87em;line-height:1.68;}
+.ib.red{background:var(--acc-bg);border:1px solid var(--acc-brd);color:var(--acc2);}
+.ib.gold{background:var(--gold-bg);border:1px solid var(--gold-brd);color:var(--gold2);}
+.ib.steel{background:var(--stl-bg);border:1px solid var(--stl-brd);color:var(--cobalt);}
+.ib.teal{background:var(--teal-bg);border:1px solid var(--teal-brd);color:var(--teal);}
+.ib.orange{background:var(--orange-bg);border:1px solid var(--orange-brd);color:var(--orange-d);}
+.ib .ii{font-size:1.2em;flex-shrink:0;margin-top:1px;}
+.ib p strong{color:inherit;}
+.ib p{margin:0;}
+
+/* ── GRID 2 COL ── */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:20px;}
+@media(max-width:620px){.grid2{grid-template-columns:1fr;}}
+
+/* ── STAT CARDS ── */
+.stat-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r2);padding:18px 20px;box-shadow:var(--sh2);display:flex;align-items:flex-start;gap:14px;}
+.sc-ico{width:40px;height:40px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.2em;flex-shrink:0;}
+.sc-num{font-family:var(--font-d);font-size:1.8em;font-weight:800;color:var(--navy);line-height:1;}
+.sc-num em{font-style:normal;color:var(--cobalt);font-size:.65em;}
+.sc-lbl{font-size:.75em;color:var(--ink3);margin-top:2px;line-height:1.4;}
+
+/* ── NORMA TABLE ── */
+.norma-table{width:100%;border-collapse:collapse;font-size:.85em;}
+.norma-table th{background:linear-gradient(90deg,var(--navy),var(--cobalt));color:#fff;padding:10px 14px;text-align:left;font-weight:600;letter-spacing:.04em;}
+.norma-table th:first-child{border-radius:var(--r) 0 0 0;}
+.norma-table th:last-child{border-radius:0 var(--r) 0 0;}
+.norma-table td{padding:10px 14px;border-bottom:1px solid var(--brd2);color:var(--ink2);vertical-align:top;line-height:1.55;}
+.norma-table tr:last-child td{border-bottom:none;}
+.norma-table tr:nth-child(even) td{background:var(--card2);}
+.norma-table .nt-lbl{font-weight:700;color:var(--navy);font-size:.82em;}
+
+/* ── STEP CARD (para guía) ── */
+.step-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r3);overflow:hidden;box-shadow:var(--sh);margin-bottom:24px;}
+.step-head{display:flex;align-items:center;gap:0;background:linear-gradient(90deg,var(--navy),var(--cobalt));padding:16px 26px;}
+.step-num{font-family:var(--font-d);font-size:2rem;font-weight:800;color:rgba(255,255,255,.25);line-height:1;margin-right:16px;flex-shrink:0;}
+.step-info{flex:1;}
+.step-tag{font-size:.63em;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:rgba(255,255,255,.6);margin-bottom:3px;}
+.step-title{font-family:var(--font-d);font-size:1.05em;font-weight:700;color:#fff;line-height:1.2;}
+.step-icon{font-size:1.6em;flex-shrink:0;}
+.step-body{padding:24px 26px;}
+.step-intro{font-size:.9em;color:var(--ink2);line-height:1.7;margin-bottom:18px;padding:14px 18px;background:var(--card2);border-radius:var(--r);border-left:3px solid var(--cobalt);}
+
+/* ── CAMPO ITEM (campos del formulario) ── */
+.campo-item{border-radius:var(--r2);border:1px solid var(--border);margin-bottom:12px;overflow:hidden;background:var(--card);}
+.campo-head{display:flex;align-items:center;gap:10px;padding:13px 18px;background:var(--card2);border-bottom:1px solid var(--brd2);}
+.campo-ico{width:28px;height:28px;border-radius:8px;background:var(--stl-bg);border:1px solid var(--stl-brd);display:flex;align-items:center;justify-content:center;font-size:.85em;flex-shrink:0;}
+.campo-lbl{font-size:.8em;font-weight:700;color:var(--cobalt);flex:1;}
+.campo-req{font-size:.67em;font-weight:700;color:var(--acc2);background:var(--acc-bg);border:1px solid var(--acc-brd);padding:2px 8px;border-radius:20px;}
+.campo-opt{font-size:.67em;font-weight:600;color:var(--ink3);background:var(--card2);border:1px solid var(--border);padding:2px 8px;border-radius:20px;}
+.campo-body{padding:13px 18px;font-size:.84em;color:var(--ink2);line-height:1.7;}
+.campo-tip{display:flex;gap:8px;align-items:flex-start;margin-top:10px;background:var(--gold-bg);border:1px solid var(--gold-brd);border-radius:var(--r);padding:10px 14px;font-size:.82em;color:var(--gold2);}
+
+/* ── NIVEL DEMO ── */
+.nivel-demo{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;}
+.nd-btn{flex:1;min-width:80px;padding:9px 8px;border-radius:var(--r);border:2px solid;text-align:center;font-size:.75em;font-weight:700;}
+.nd-no{border-color:var(--teal-brd);color:var(--teal);background:var(--teal-bg);}
+.nd-leve{border-color:var(--gold-brd);color:var(--gold2);background:var(--gold-bg);}
+.nd-mod{border-color:var(--orange-brd);color:var(--orange-d);background:var(--orange-bg);}
+.nd-alto{border-color:var(--acc-brd);color:var(--acc2);background:var(--acc-bg);}
+
+/* ── ALERTA RESERVA ── */
+.alerta-reserva{background:rgba(192,57,43,.05);border:1.5px solid rgba(192,57,43,.28);border-left:4px solid var(--acc2);border-radius:var(--r2);padding:16px 20px;margin-bottom:20px;}
+.alerta-reserva h3{font-family:var(--font-d);font-size:.95em;font-weight:800;color:var(--acc2);margin-bottom:6px;}
+.alerta-reserva p{font-size:.84em;color:var(--ink2);line-height:1.65;}
+
+/* ── CHIPS DISPLAY (solo decorativos) ── */
+.chip-d{display:inline-flex;align-items:center;gap:4px;padding:4px 11px;border-radius:20px;font-size:.74em;font-weight:600;border:1px solid;margin:3px;}
+.cd-r{background:var(--acc-bg);border-color:var(--acc-brd);color:var(--acc2);}
+.cd-g{background:var(--gold-bg);border-color:var(--gold-brd);color:var(--gold2);}
+.cd-s{background:var(--stl-bg);border-color:var(--stl-brd);color:var(--cobalt);}
+.cd-t{background:var(--teal-bg);border-color:var(--teal-brd);color:var(--teal);}
+
+/* ── FOOTER ── */
+.footer{border-top:1px solid var(--border);padding:13px 36px;display:flex;justify-content:space-between;align-items:center;font-size:.72em;color:var(--ink3);flex-wrap:wrap;gap:8px;background:var(--surface);}
+.footer b{color:var(--ink);}
+
+/* ── PRINT ── */
+@media print{
+  .stripe,.topbar{position:static!important;}
+  .hero{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  .card,.mc,.step-card{break-inside:avoid;box-shadow:none;}
+}
+</style>
+</head>
+<body>
+
+<div class="stripe"></div>
+
+<div class="topbar">
+  <div class="tb-brand">
+    <div style="background:#fff;border-radius:7px;padding:6px 14px;display:flex;align-items:center;box-shadow:0 1px 6px rgba(0,0,0,.12);">
+      <div style="display:flex;flex-direction:column;align-items:center;line-height:1.2;">
+        <span style="font-weight:800;font-size:1.2em;color:#002855;letter-spacing:.05em;">GESEG</span>
+        <span style="font-size:.55em;font-weight:600;color:#0057A8;letter-spacing:.03em;">Gestión de la Seguridad S.A.S.</span>
+      </div>
+    </div>
+    <div style="width:1px;height:28px;background:rgba(0,40,85,.14);flex-shrink:0;"></div>
+    <div class="tb-name">OSCC — Barranquilla 2026
+      <span>Guía de Diligenciamiento · Problema Público N° 7</span>
+    </div>
+  </div>
+  <div class="tb-pills">
+    <span class="pill pill-red">PP7 · Reservado</span>
+    <span class="pill pill-teal">Guía de Diligenciamiento</span>
+    <span class="pill pill-stl">Consultoría Fase 2 · 2026</span>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+    <div class="doc-badge">Guía de Diligenciamiento · Documento Operativo de Campo</div>
+    <h1>Cómo diligenciar la<br><em>Ficha de Levantamiento PP7:</em><br>Vigilancia Privada Ilegal</h1>
+    <div class="hero-meta">
+      <div class="hm-item"><div class="hm-val">5</div><div class="hm-lbl">Secciones del formulario</div></div>
+      <div class="hm-sep"></div>
+      <div class="hm-item"><div class="hm-val">9<em> m.</em></div><div class="hm-lbl">Manifestaciones a valorar</div></div>
+      <div class="hm-sep"></div>
+      <div class="hm-item"><div class="hm-val">27</div><div class="hm-lbl">Puntos máx. de riesgo</div></div>
+      <div class="hm-sep"></div>
+      <div class="hm-item"><div class="hm-val">🔒</div><div class="hm-lbl">Uso reservado</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <!-- INTRO -->
+  <div class="sec-divider"><div class="sd-dot"></div><div class="sd-line"></div></div>
+  <div class="sec-title">¿Qué es y para <em>qué sirve</em> este formulario?</div>
+
+  <div class="grid2">
+    <div class="ib steel" style="margin:0"><span class="ii">🎯</span><p><strong>Objetivo:</strong> Recoger información sistemática sobre la presencia y el nivel de las manifestaciones de la vigilancia privada ilegal en el Barrio Rebolo, como insumo para el diagnóstico estratégico del proyecto OSCC 2026.</p></div>
+    <div class="ib gold" style="margin:0"><span class="ii">👤</span><p><strong>¿Quién puede diligenciarlo?</strong> Exclusivamente funcionarios autorizados de la OSCC, consultores del proyecto VIRTUS GLOBAL o técnicos territoriales designados por el coordinador del proyecto.</p></div>
+    <div class="ib teal" style="margin:0"><span class="ii">📅</span><p><strong>¿Cuándo se diligencia?</strong> Después de un recorrido de campo, una entrevista institucional, un taller comunitario o cualquier ejercicio de recolección de información en el sector.</p></div>
+    <div class="ib red" style="margin:0"><span class="ii">🔒</span><p><strong>Confidencialidad:</strong> La información recolectada tiene carácter <strong>reservado</strong>. No debe compartirse con personas no autorizadas ni publicarse en canales abiertos.</p></div>
+  </div>
+
+  <div style="margin-top:28px;"></div>
+
+  <!-- ── SECCIÓN 1 ── -->
+  <div class="sec-divider"><div class="sd-dot"></div><div class="sd-line"></div></div>
+  <div class="sec-title">Sección 1: <em>Identificación</em> del Levantamiento</div>
+  <div class="sec-sub">Datos básicos que permiten ubicar en tiempo y espacio el ejercicio de recolección. Son los campos que dan trazabilidad al proceso.</div>
+
+  <div class="step-card">
+    <div class="step-head">
+      <div class="step-num">01</div>
+      <div class="step-info">
+        <div class="step-tag">Sección 1 de 5</div>
+        <div class="step-title">Identificación del Levantamiento</div>
+      </div>
+      <div class="step-icon">📋</div>
+    </div>
+    <div class="step-body">
+      <div class="step-intro">Esta sección registra quién hace el levantamiento, cuándo, dónde y con qué metodología. Todos los campos de esta sección son de fácil diligenciamiento y deben completarse <strong>antes de iniciar el trabajo de campo</strong>, no después.</div>
+      <div class="campo-item">
+          <div class="campo-head"><div class="campo-ico">📅</div><span class="campo-lbl">Fecha del levantamiento</span><span class="campo-req">Obligatorio</span></div>
+          <div class="campo-body">Seleccione la fecha en que realizó el recorrido o la entrevista. <strong>No confundir con la fecha de digitación del formulario.</strong><div class="campo-tip"><span>💡</span><span>Si el levantamiento tomó varios días, registre la fecha del primer día de campo.</span></div></div>
+        </div>
+      <div class="campo-item">
+          <div class="campo-head"><div class="campo-ico">⏰</div><span class="campo-lbl">Hora de inicio</span><span class="campo-req">Obligatorio</span></div>
+          <div class="campo-body">Registre la hora en que comenzó el recorrido o la actividad de recolección. Es importante para correlacionar observaciones con horarios de mayor actividad del fenómeno.<div class="campo-tip"><span>💡</span><span>El PP7 (vigilancia ilegal) suele tener mayor visibilidad en las horas de la tarde y noche.</span></div></div>
+        </div>
+      <div class="campo-item">
+          <div class="campo-head"><div class="campo-ico">👤</div><span class="campo-lbl">Nombre del responsable</span><span class="campo-req">Obligatorio</span></div>
+          <div class="campo-body">Nombre completo del funcionario o consultor que realiza el levantamiento. Este dato es obligatorio para la trazabilidad del proceso.<div class="campo-tip"><span>💡</span><span>Solo puede registrarse como responsable quien tenga autorización formal del coordinador del proyecto.</span></div></div>
+        </div>
+      <div class="campo-item">
+          <div class="campo-head"><div class="campo-ico">🏢</div><span class="campo-lbl">Cargo / Rol</span><span class="campo-opt">Opcional</span></div>
+          <div class="campo-body">Seleccione el cargo que corresponde a su función dentro del proyecto. Esto permite identificar el nivel de formación y el acceso autorizado a la información.<div class="campo-tip"><span>💡</span><span>Si su cargo no aparece en la lista, seleccione "Otro" y contáctese con el coordinador.</span></div></div>
+        </div>
+      <div class="campo-item">
+          <div class="campo-head"><div class="campo-ico">📍</div><span class="campo-lbl">Barrio / Sector específico</span><span class="campo-req">Obligatorio</span></div>
+          <div class="campo-body">Complete o ajuste el sector específico dentro del Barrio Rebolo donde se realizó el levantamiento (Ej: Rebolo — Sector La Poza, Rebolo — Calle del Comercio).<div class="campo-tip"><span>💡</span><span>El formulario tiene "Rebolo" como valor por defecto. Especifique el sub-sector siempre que sea posible.</span></div></div>
+        </div>
+      <div class="campo-item">
+          <div class="campo-head"><div class="campo-ico">🔍</div><span class="campo-lbl">Tipo de levantamiento</span><span class="campo-opt">Opcional</span></div>
+          <div class="campo-body">Seleccione la metodología usada:<br>• <strong>Recorrido de campo:</strong> Observación directa en el territorio<br>• <strong>Mixto:</strong> Combinación de campo con consulta de información institucional<br>• <strong>Taller comunitario:</strong> Información obtenida en reunión con comunidad<br>• <strong>Análisis institucional:</strong> Solo fuentes secundarias, sin visita al sector<div class="campo-tip"><span>💡</span><span>Para el PP7, se recomienda siempre el recorrido de campo o el modo mixto por la naturaleza observable de varias manifestaciones.</span></div></div>
+        </div>
+    </div>
+  </div>
+
+  <!-- ── SECCIÓN 2 ── -->
+  <div class="step-card">
+    <div class="step-head">
+      <div class="step-num">02</div>
+      <div class="step-info">
+        <div class="step-tag">Sección 2 de 5</div>
+        <div class="step-title">Contexto del Sector Observado</div>
+      </div>
+      <div class="step-icon">🏘️</div>
+    </div>
+    <div class="step-body">
+      <div class="step-intro">Describe el entorno físico y social del sector donde se realizó el levantamiento. Esta sección ayuda a <strong>contextualizar</strong> el nivel de las manifestaciones: la misma manifestación tiene diferente peso según el tipo de zona.</div>
+      <div class="campo-item">
+          <div class="campo-head"><div class="campo-ico">📝</div><span class="campo-lbl">Descripción general del sector</span><span class="campo-opt">Opcional</span></div>
+          <div class="campo-body">Escriba una descripción libre del entorno: tipo de construcciones, nivel de densidad, actividad comercial, presencia de transporte, condiciones de las vías, etc.<div class="campo-tip"><span>💡</span><span>Máximo 600 caracteres. Enfóquese en lo relevante para el PP7: ¿Es una zona de comercio? ¿Hay alta circulación de proveedores? ¿Hay zonas sin iluminación que favorecen la operación ilegal?</span></div></div>
+        </div>
+      <div class="campo-item">
+          <div class="campo-head"><div class="campo-ico">🗺️</div><span class="campo-lbl">Tipo de zona</span><span class="campo-opt">Opcional</span></div>
+          <div class="campo-body">Seleccione la categoría que mejor describe el sector:<br>• <strong>Residencial popular:</strong> Predominan casas y viviendas<br>• <strong>Comercial / mixta:</strong> Hay comercio junto a viviendas<br>• <strong>Corredor fluvial:</strong> Zona cercana al río Magdalena<br>• <strong>Periférica:</strong> Zona de borde o invasión<div class="campo-tip"><span>💡</span><span>El PP7 suele ser más intenso en zonas comerciales/mixtas y en corredores de acceso al barrio.</span></div></div>
+        </div>
+      <div class="campo-item">
+          <div class="campo-head"><div class="campo-ico">⏳</div><span class="campo-lbl">Tiempo de la problemática</span><span class="campo-opt">Opcional</span></div>
+          <div class="campo-body">Estime cuánto tiempo lleva activo el operador ilegal en el sector. Si no lo sabe con certeza, consulte a líderes comunitarios o habitantes antiguos del sector.<div class="campo-tip"><span>💡</span><span>Una presencia de más de 3 años indica arraigo estructural del problema y requiere intervención más compleja.</span></div></div>
+        </div>
+      <div class="campo-item">
+          <div class="campo-head"><div class="campo-ico">📍</div><span class="campo-lbl">Localización GPS</span><span class="campo-opt">Opcional</span></div>
+          <div class="campo-body">Use el botón "Obtener GPS" para capturar automáticamente las coordenadas del punto donde se realizó la observación principal.<div class="campo-tip"><span>💡</span><span>Si el dispositivo no tiene GPS preciso, registre manualmente las coordenadas a partir de Google Maps. Las coordenadas de Rebolo están alrededor de Lat: 10.97, Lng: -74.78.</span></div></div>
+        </div>
+    </div>
+  </div>
+
+  <!-- ── SECCIÓN 3 ── -->
+  <div class="step-card">
+    <div class="step-head">
+      <div class="step-num">03</div>
+      <div class="step-info">
+        <div class="step-tag">Sección 3 de 5 · Núcleo del formulario</div>
+        <div class="step-title">Las 9 Manifestaciones — Cómo valorarlas</div>
+      </div>
+      <div class="step-icon">⚠️</div>
+    </div>
+    <div class="step-body">
+      <div class="step-intro">Esta es la sección más importante del formulario. Contiene las <strong>9 manifestaciones</strong> del PP7 que deben ser valoradas. Para cada una debe: (1) seleccionar el nivel de presencia, (2) escribir una descripción concreta de lo observado, y (3) indicar la fuente de información.</div>
+
+      <div class="ib gold"><span class="ii">💡</span><p><strong>Cómo usar el acordeón:</strong> Cada manifestación aparece como una tarjeta con un encabezado. Haga clic en el encabezado para expandirla y ver los campos de valoración. Puede tener varias abiertas al mismo tiempo.</p></div>
+
+      <!-- ESCALA DE NIVELES -->
+      <div class="card" style="margin-bottom:18px;">
+        <div class="card-hdr"><div class="c-ico ci-gold">📊</div><div><div class="c-eyebrow">Criterio de valoración</div><div class="c-ttl">Escala de 4 niveles para cada manifestación</div></div></div>
+        <div class="card-body" style="padding:16px 22px;">
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <div style="display:flex;align-items:flex-start;gap:12px;padding:10px 14px;background:var(--teal-bg);border:1px solid var(--teal-brd);border-radius:var(--r);">
+              <span style="font-size:1.1em;flex-shrink:0;margin-top:1px;">🟢</span>
+              <div><strong style="color:var(--teal);font-size:.88em;">No presente:</strong><span style="font-size:.85em;color:var(--ink2);margin-left:6px;">No hay ninguna evidencia ni reporte de esta manifestación en el sector. La situación no ha sido ni observada ni referida por nadie durante el levantamiento.</span></div>
+            </div>
+            <div style="display:flex;align-items:flex-start;gap:12px;padding:10px 14px;background:var(--gold-bg);border:1px solid var(--gold-brd);border-radius:var(--r);">
+              <span style="font-size:1.1em;flex-shrink:0;margin-top:1px;">🟡</span>
+              <div><strong style="color:var(--gold2);font-size:.88em;">Leve:</strong><span style="font-size:.85em;color:var(--ink2);margin-left:6px;">Hay indicios aislados o un reporte esporádico. El impacto en la vida cotidiana es bajo. La manifestación no es generalizada ni percibida como amenaza por la mayoría.</span></div>
+            </div>
+            <div style="display:flex;align-items:flex-start;gap:12px;padding:10px 14px;background:var(--orange-bg);border:1px solid var(--orange-brd);border-radius:var(--r);">
+              <span style="font-size:1.1em;flex-shrink:0;margin-top:1px;">🟠</span>
+              <div><strong style="color:var(--orange-d);font-size:.88em;">Moderada:</strong><span style="font-size:.85em;color:var(--ink2);margin-left:6px;">Es percibida por una parte significativa de la comunidad como un hecho habitual. Genera restricciones concretas en la vida de los ciudadanos. Requiere intervención planificada.</span></div>
+            </div>
+            <div style="display:flex;align-items:flex-start;gap:12px;padding:10px 14px;background:var(--acc-bg);border:1px solid var(--acc-brd);border-radius:var(--r);">
+              <span style="font-size:1.1em;flex-shrink:0;margin-top:1px;">🔴</span>
+              <div><strong style="color:var(--acc2);font-size:.88em;">Alta:</strong><span style="font-size:.85em;color:var(--ink2);margin-left:6px;">La manifestación es abierta, generalizada y normalizada. La comunidad la vive como un hecho estructural e inamovible. Requiere intervención urgente y articulación con autoridades judiciales y de seguridad.</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- INSTRUCCIONES POR MANIFESTACIÓN -->
+      <div class="card" style="margin-bottom:0;">
+        <div class="card-hdr"><div class="c-ico ci-stl">📋</div><div><div class="c-eyebrow">Guía rápida por manifestación</div><div class="c-ttl">Qué observar y cómo valorar cada una de las 9 manifestaciones</div></div></div>
+        <div class="card-body" style="padding:16px 22px;">
+          <div style="display:flex;flex-direction:column;gap:10px;">
+
+            <div style="display:flex;gap:12px;padding:12px 16px;border:1px solid var(--border);border-radius:var(--r2);background:var(--card2);">
+              <div style="width:28px;height:28px;border-radius:50%;background:var(--gold-bg);border:1.5px solid var(--gold-brd);display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-weight:800;font-size:.88em;color:var(--gold2);flex-shrink:0;">1</div>
+              <div><strong style="font-size:.85em;color:var(--ink);">Distintivos (busos, pitos, motos):</strong><p style="font-size:.82em;color:var(--ink2);margin-top:3px;line-height:1.6;">Observe visualmente si hay personas con uniformes, motos con distintivos particulares o señales sonoras que indiquen operación de vigilancia. Documente color, tipo de prenda y forma de movilización. <em style="color:var(--acc2);">No interactúe con ellos directamente.</em></p></div>
+            </div>
+
+            <div style="display:flex;gap:12px;padding:12px 16px;border:1px solid var(--border);border-radius:var(--r2);background:var(--card2);">
+              <div style="width:28px;height:28px;border-radius:50%;background:var(--gold-bg);border:1.5px solid var(--gold-brd);display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-weight:800;font-size:.88em;color:var(--gold2);flex-shrink:0;">2</div>
+              <div><strong style="font-size:.85em;color:var(--ink);">Cobro de protección (vacuna):</strong><p style="font-size:.82em;color:var(--ink2);margin-top:3px;line-height:1.6;">No pregunte directamente a los afectados "¿le cobran vacuna?". Aborde el tema indirectamente: <em>"¿Hay algún tipo de cobro por operar aquí?"</em> o <em>"¿Conoce de algún tipo de aporte que hagan los negocios del sector?"</em>. Registre montos y periodicidad si se obtienen.</p></div>
+            </div>
+
+            <div style="display:flex;gap:12px;padding:12px 16px;border:1px solid var(--border);border-radius:var(--r2);background:var(--card2);">
+              <div style="width:28px;height:28px;border-radius:50%;background:var(--gold-bg);border:1.5px solid var(--gold-brd);display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-weight:800;font-size:.88em;color:var(--gold2);flex-shrink:0;">3</div>
+              <div><strong style="font-size:.85em;color:var(--ink);">Escoltas a proveedores:</strong><p style="font-size:.82em;color:var(--ink2);margin-top:3px;line-height:1.6;">Consulte a transportistas, distribuidores y tenderos que abastecen el sector. Pregunte si deben avisar su llegada o coordinar con alguna persona para ingresar. Si hay acompañamiento en las rutas de entrega, esto indica presencia activa de la manifestación.</p></div>
+            </div>
+
+            <div style="display:flex;gap:12px;padding:12px 16px;border:1px solid var(--border);border-radius:var(--r2);background:var(--card2);">
+              <div style="width:28px;height:28px;border-radius:50%;background:var(--gold-bg);border:1.5px solid var(--gold-brd);display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-weight:800;font-size:.88em;color:var(--gold2);flex-shrink:0;">4</div>
+              <div><strong style="font-size:.85em;color:var(--ink);">Marcación de propiedad privada:</strong><p style="font-size:.82em;color:var(--ink2);margin-top:3px;line-height:1.6;">Observe fachadas de casas, locales, puertas y portones. Las marcas pueden ser stickers, grafitis específicos, números o símbolos. Fotografíe las marcas sin incluir personas ni datos que identifiquen propietarios. Consulte discretamente a vecinos sobre el significado.</p></div>
+            </div>
+
+            <div style="display:flex;gap:12px;padding:12px 16px;border:1px solid var(--border);border-radius:var(--r2);background:var(--card2);">
+              <div style="width:28px;height:28px;border-radius:50%;background:var(--gold-bg);border:1.5px solid var(--gold-brd);display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-weight:800;font-size:.88em;color:var(--gold2);flex-shrink:0;">5</div>
+              <div><strong style="font-size:.85em;color:var(--ink);">Porte permanente de armas:</strong><p style="font-size:.82em;color:var(--ink2);margin-top:3px;line-height:1.6;"><em style="color:var(--acc2);font-weight:700;">Seguridad personal:</em> Si observa personas portando armas abiertamente, NO interactúe con ellas. Registre la observación en el formulario y retire del sector. Este es un indicador de nivel <strong>Alta</strong> si la exhibición es habitual y recurrente según testimonios comunitarios.</p></div>
+            </div>
+
+            <div style="display:flex;gap:12px;padding:12px 16px;border:1px solid var(--border);border-radius:var(--r2);background:var(--card2);">
+              <div style="width:28px;height:28px;border-radius:50%;background:var(--gold-bg);border:1.5px solid var(--gold-brd);display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-weight:800;font-size:.88em;color:var(--gold2);flex-shrink:0;">6</div>
+              <div><strong style="font-size:.85em;color:var(--ink);">Alias y códigos de comunicación:</strong><p style="font-size:.82em;color:var(--ink2);margin-top:3px;line-height:1.6;">Consulte a líderes comunitarios de confianza con quienes tenga una relación establecida. No registre alias ni apodos específicos en el formulario, solo el patrón: "¿Existe algún nombre con el que la gente identifica al grupo que hace vigilancia?". La respuesta positiva ya es indicador suficiente.</p></div>
+            </div>
+
+            <div style="display:flex;gap:12px;padding:12px 16px;border:1px solid var(--border);border-radius:var(--r2);background:var(--card2);">
+              <div style="width:28px;height:28px;border-radius:50%;background:var(--gold-bg);border:1.5px solid var(--gold-brd);display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-weight:800;font-size:.88em;color:var(--gold2);flex-shrink:0;">7</div>
+              <div><strong style="font-size:.85em;color:var(--ink);">Pago por acompañamiento cotidiano:</strong><p style="font-size:.82em;color:var(--ink2);margin-top:3px;line-height:1.6;">Pregunte a los residentes sobre su movilidad en el sector: <em>"¿Puede ir libremente al mercado, al banco o a hacer compras?"</em>. Si mencionan que deben "pedir permiso", "avisar" o "acompañarse" de alguien del sector para hacer actividades normales, es señal de esta manifestación.</p></div>
+            </div>
+
+            <div style="display:flex;gap:12px;padding:12px 16px;border:1px solid var(--border);border-radius:var(--r2);background:var(--card2);">
+              <div style="width:28px;height:28px;border-radius:50%;background:var(--gold-bg);border:1.5px solid var(--gold-brd);display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-weight:800;font-size:.88em;color:var(--gold2);flex-shrink:0;">8</div>
+              <div><strong style="font-size:.85em;color:var(--ink);">Servicios financieros ilegales (gota a gota):</strong><p style="font-size:.82em;color:var(--ink2);margin-top:3px;line-height:1.6;">Pregunte a residentes y comerciantes sobre el acceso a crédito: <em>"¿Conoce de personas que presten dinero en el sector?"</em>. Si mencionan tarjetas, cobros diarios o tasas de interés muy altas, es indicador de esta manifestación. Registre si circulan tarjetas físicas del servicio.</p></div>
+            </div>
+
+            <div style="display:flex;gap:12px;padding:12px 16px;border:1px solid var(--border);border-radius:var(--r2);background:var(--card2);">
+              <div style="width:28px;height:28px;border-radius:50%;background:var(--gold-bg);border:1.5px solid var(--gold-brd);display:flex;align-items:center;justify-content:center;font-family:var(--font-d);font-weight:800;font-size:.88em;color:var(--gold2);flex-shrink:0;">9</div>
+              <div><strong style="font-size:.85em;color:var(--ink);">Nombre popular del servicio:</strong><p style="font-size:.82em;color:var(--ink2);margin-top:3px;line-height:1.6;">Pregunte indirectamente: <em>"¿Con qué nombre reconocen aquí a quienes hacen la vigilancia?"</em>. Si la comunidad usa un nombre específico con naturalidad — sin nerviosismo ni negativa — indica alta normalización del actor ilegal. Marque el nivel correspondiente pero <strong>no registre el nombre en el formulario</strong>.</p></div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── SECCIÓN 4 ── -->
+  <div class="step-card">
+    <div class="step-head">
+      <div class="step-num">04</div>
+      <div class="step-info">
+        <div class="step-tag">Sección 4 de 5</div>
+        <div class="step-title">Perfil del Operador Ilegal</div>
+      </div>
+      <div class="step-icon">🔍</div>
+    </div>
+    <div class="step-body">
+      <div class="step-intro">Esta sección busca caracterizar la <strong>estructura y la dimensión territorial</strong> del operador ilegal. No registre datos que identifiquen personas. El objetivo es describir el patrón organizacional, no identificar individuos.</div>
+
+      <div class="campo-item">
+          <div class="campo-head"><div class="campo-ico">👥</div><span class="campo-lbl">Estimado de personas vinculadas</span><span class="campo-opt">Opcional</span></div>
+          <div class="campo-body">Estime el número de personas que parecen estar vinculadas al operador ilegal en el sector. Las opciones son rangos amplios para no requerir conteos precisos.<div class="campo-tip"><span>💡</span><span>Puede basarse en observaciones durante varios días o en relatos comunitarios. Si no tiene certeza, seleccione "No determinado".</span></div></div>
+        </div>
+      <div class="campo-item">
+          <div class="campo-head"><div class="campo-ico">🗺️</div><span class="campo-lbl">Extensión territorial del control</span><span class="campo-opt">Opcional</span></div>
+          <div class="campo-body">Estime qué tan extenso es el área de control del operador. Las opciones van desde una manzana hasta todo el barrio.<div class="campo-tip"><span>💡</span><span>Un control que abarca "todo el barrio" indica un operador estructurado con varios integrantes y alta relevancia para el diagnóstico.</span></div></div>
+        </div>
+      <div class="campo-item">
+          <div class="campo-head"><div class="campo-ico">🏪</div><span class="campo-lbl">Perfil de víctimas del cobro</span><span class="campo-opt">Opcional</span></div>
+          <div class="campo-body">Marque todos los tipos de actores que están sujetos al cobro de protección según lo que observó o le reportaron.<div class="campo-tip"><span>💡</span><span>Los checkboxes permiten múltiple selección. Si todos los tipos están afectados, indica un control territorial total.</span></div></div>
+        </div>
+      <div class="campo-item">
+          <div class="campo-head"><div class="campo-ico">🔗</div><span class="campo-lbl">Vínculo con estructuras criminales mayores</span><span class="campo-opt">Opcional</span></div>
+          <div class="campo-body">Valore si el operador parece ser independiente o si hay señales de que responde a una estructura criminal mayor (grupo armado organizado, banda criminal, etc.)<div class="campo-tip"><span>💡</span><span>Un vínculo con estructuras mayores implica mayor complejidad en la intervención y requiere coordinación con SIJIN y Fiscalía.</span></div></div>
+        </div>
+      <div class="campo-item">
+          <div class="campo-head"><div class="campo-ico">📸</div><span class="campo-lbl">Fotos del sector</span><span class="campo-opt">Opcional</span></div>
+          <div class="campo-body">Fotografíe evidencia física del control territorial: marcaciones en muros, zonas de control, esquinas de vigilancia, carteles u otros elementos físicos observables.<div class="campo-tip"><span>💡</span><span><strong>Nunca fotografíe personas, especialmente los vigilantes ilegales</strong>. Solo documente evidencia física y el contexto del sector.</span></div></div>
+        </div>
+    </div>
+  </div>
+
+  <!-- ── SECCIÓN 5 ── -->
+  <div class="step-card">
+    <div class="step-head">
+      <div class="step-num">05</div>
+      <div class="step-info">
+        <div class="step-tag">Sección 5 de 5</div>
+        <div class="step-title">Cierre y Envío de la Ficha</div>
+      </div>
+      <div class="step-icon">✅</div>
+    </div>
+    <div class="step-body">
+      <div class="step-intro">La sección de cierre integra los hallazgos del levantamiento en una conclusión accionable. Es el insumo directo para la toma de decisiones del equipo técnico OSCC.</div>
+      <div class="campo-item">
+          <div class="campo-head"><div class="campo-ico">📝</div><span class="campo-lbl">Conclusión general</span><span class="campo-req">Obligatorio</span></div>
+          <div class="campo-body">Redacte un resumen ejecutivo del levantamiento. Incluya: (1) nivel general del fenómeno, (2) manifestaciones más críticas encontradas, (3) actores afectados prioritarios, y (4) acción institucional que recomienda.<div class="campo-tip"><span>💡</span><span>Mínimo 3 oraciones. Máximo 800 caracteres. Use lenguaje directo y técnico, no narrativo.</span></div></div>
+        </div>
+      <div class="campo-item">
+          <div class="campo-head"><div class="campo-ico">🚨</div><span class="campo-lbl">Nivel de urgencia</span><span class="campo-opt">Opcional</span></div>
+          <div class="campo-body">Seleccione el nivel de urgencia de intervención:<br>• <strong>Baja:</strong> El fenómeno existe pero no requiere acción inmediata<br>• <strong>Media:</strong> Requiere planificación en el próximo mes<br>• <strong>Alta:</strong> Requiere articulación institucional en 4 semanas<br>• <strong>Crítica:</strong> Activación inmediata de protocolos de seguridad<div class="campo-tip"><span>💡</span><span>Para el PP7, si la M5 (porte de armas) o la M2 (cobros) tienen nivel "Alta", el nivel de urgencia debe ser al menos "Alta".</span></div></div>
+        </div>
+      <div class="campo-item">
+          <div class="campo-head"><div class="campo-ico">⚡</div><span class="campo-lbl">Acciones a activar</span><span class="campo-opt">Opcional</span></div>
+          <div class="campo-body">Marque las entidades y mecanismos que deben activarse como respuesta. Para el PP7, las acciones más frecuentes son: alerta SIJIN, articulación con Fiscalía y mesa de Consejo de Seguridad.<div class="campo-tip"><span>💡</span><span>Puede marcar múltiples acciones. El equipo coordinador de la OSCC validará y priorizará las acciones seleccionadas.</span></div></div>
+        </div>
+
+      <div class="ib gold" style="margin-top:16px;"><span class="ii">🔑</span><p><strong>Código único de registro:</strong> Al presionar "Enviar Ficha" el sistema genera automáticamente un código único (Ej: PP7-REB-4X2K9A). Guárdelo o anótelo. Este código es la referencia para dar seguimiento al levantamiento en el sistema de gestión de la OSCC.</p></div>
+    </div>
+  </div>
+
+  <!-- ERRORES FRECUENTES -->
+  <div class="sec-divider"><div class="sd-dot"></div><div class="sd-line"></div></div>
+  <div class="sec-title">Errores <em>Frecuentes</em> — Cómo evitarlos</div>
+
+  <div class="card">
+    <div class="card-body">
+      <div style="display:flex;flex-direction:column;gap:12px;">
+        <div style="display:flex;gap:12px;padding:12px 16px;background:var(--acc-bg);border:1px solid var(--acc-brd);border-radius:var(--r2);">
+          <span style="font-size:1.3em;flex-shrink:0;">❌</span>
+          <div><strong style="font-size:.88em;color:var(--acc2);">Registrar alias o nombres de personas:</strong><p style="font-size:.83em;color:var(--ink2);margin-top:3px;line-height:1.6;">El formulario tiene carácter institucional público. No escriba alias, apodos, nombres de integrantes o cualquier dato que pueda identificar a personas en los campos de texto libre. Esta información debe reportarse por canales seguros directamente al coordinador.</p></div>
+        </div>
+        <div style="display:flex;gap:12px;padding:12px 16px;background:var(--acc-bg);border:1px solid var(--acc-brd);border-radius:var(--r2);">
+          <span style="font-size:1.3em;flex-shrink:0;">❌</span>
+          <div><strong style="font-size:.88em;color:var(--acc2);">Confundir "no observé" con "no existe":</strong><p style="font-size:.83em;color:var(--ink2);margin-top:3px;line-height:1.6;">Si durante su visita no observó una manifestación, no significa necesariamente que no exista. Si no tiene información suficiente para valorar una manifestación, déjela sin selección y anótelo en el campo de descripción ("No se obtuvo información suficiente sobre esta manifestación").</p></div>
+        </div>
+        <div style="display:flex;gap:12px;padding:12px 16px;background:var(--acc-bg);border:1px solid var(--acc-brd);border-radius:var(--r2);">
+          <span style="font-size:1.3em;flex-shrink:0;">❌</span>
+          <div><strong style="font-size:.88em;color:var(--acc2);">Subvalorar el nivel por temor a la acción institucional:</strong><p style="font-size:.83em;color:var(--ink2);margin-top:3px;line-height:1.6;">Registre el nivel real que observó, aunque implique acciones de intervención complejas. La subestimación del problema impide una respuesta efectiva y compromete la calidad del diagnóstico.</p></div>
+        </div>
+        <div style="display:flex;gap:12px;padding:12px 16px;background:var(--teal-bg);border:1px solid var(--teal-brd);border-radius:var(--r2);">
+          <span style="font-size:1.3em;flex-shrink:0;">✅</span>
+          <div><strong style="font-size:.88em;color:var(--teal);">Buena práctica recomendada:</strong><p style="font-size:.83em;color:var(--ink2);margin-top:3px;line-height:1.6;">Complete la Sección 1 (Identificación) antes de ir al campo. Lleve el formulario abierto en su dispositivo durante el recorrido. Registre observaciones en tiempo real en el campo de descripción de cada manifestación. No espere a llegar a la oficina para diligencie: los detalles se olvidan.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /wrap -->
+
+<div class="footer">
+  <div><b>OSCC Barranquilla 2026</b> · Guía de Diligenciamiento PP7 · Vigilancia Privada Ilegal · USO RESERVADO</div>
+  <div>VIRTUS GLOBAL · Consultoría Fase 2 · Barrio Rebolo · Confidencial · Versión 1.0</div>
+</div>
+
+</body>
+</html>
